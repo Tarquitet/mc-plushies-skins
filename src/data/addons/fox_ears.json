@@ -1,0 +1,5 @@
+{ "id": "fox_ears", "order": 3, "nameKey": "addon.fox_ears", "icon": "🦊", "attachTo": "head", "anchor": "top", "parts": [
+  { "id": "earL_out", "size": [2, 2.5, 1], "position": [-2.5, 1.2, 0], "color": "#f4a261", "colorable": true },
+  { "id": "earL_in", "size": [1, 1.5, 0.6], "position": [-2.5, 1.2, -0.4], "color": "#3b2f2a", "colorable": true },
+  { "id": "earR_out", "size": [2, 2.5, 1], "position": [2.5, 1.2, 0], "color": "#f4a261", "colorable": true },
+  { "id": "earR_in", "size": [1, 1.5, 0.6], "position": [2.5, 1.2, -0.4], "color": "#3b2f2a", "colorable": true } ] }

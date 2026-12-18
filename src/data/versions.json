@@ -1,0 +1,16 @@
+{
+  "defaultVersionId": "1.21.1",
+  "versions": [
+    { "id": "26.4",   "order": 1,  "label": "Minecraft 26.4 (2026)",     "resourcePackFormat": 92, "dataPackFormat": 112, "singularFolders": true,  "usesComponents": true,  "usesItemDefinitions": true,  "estimated": true },
+    { "id": "26.3",   "order": 2,  "label": "Minecraft 26.3 (2026)",     "resourcePackFormat": 88, "dataPackFormat": 108, "singularFolders": true,  "usesComponents": true,  "usesItemDefinitions": true,  "estimated": true },
+    { "id": "26.2",   "order": 3,  "label": "Minecraft 26.2 (2026)",     "resourcePackFormat": 84, "dataPackFormat": 104, "singularFolders": true,  "usesComponents": true,  "usesItemDefinitions": true,  "estimated": true },
+    { "id": "1.21.8", "order": 4,  "label": "Minecraft 1.21.6 – 1.21.8", "resourcePackFormat": 66, "dataPackFormat": 82,  "singularFolders": true,  "usesComponents": true,  "usesItemDefinitions": true,  "estimated": false },
+    { "id": "1.21.5", "order": 5,  "label": "Minecraft 1.21.5",          "resourcePackFormat": 55, "dataPackFormat": 71,  "singularFolders": true,  "usesComponents": true,  "usesItemDefinitions": true,  "estimated": false },
+    { "id": "1.21.4", "order": 6,  "label": "Minecraft 1.21.4",          "resourcePackFormat": 46, "dataPackFormat": 61,  "singularFolders": true,  "usesComponents": true,  "usesItemDefinitions": true,  "estimated": false },
+    { "id": "1.21.2", "order": 7,  "label": "Minecraft 1.21.2 – 1.21.3", "resourcePackFormat": 42, "dataPackFormat": 57,  "singularFolders": true,  "usesComponents": true,  "usesItemDefinitions": false, "estimated": false },
+    { "id": "1.21.1", "order": 8,  "label": "Minecraft 1.21 – 1.21.1",   "resourcePackFormat": 34, "dataPackFormat": 48,  "singularFolders": true,  "usesComponents": true,  "usesItemDefinitions": false, "estimated": false },
+    { "id": "1.20.5", "order": 9,  "label": "Minecraft 1.20.5 – 1.20.6", "resourcePackFormat": 32, "dataPackFormat": 41,  "singularFolders": false, "usesComponents": true,  "usesItemDefinitions": false, "estimated": false },
+    { "id": "1.20.1", "order": 10, "label": "Minecraft 1.20 – 1.20.4",   "resourcePackFormat": 15, "dataPackFormat": 15,  "singularFolders": false, "usesComponents": false, "usesItemDefinitions": false, "estimated": false },
+    { "id": "1.19.4", "order": 11, "label": "Minecraft 1.19.4 (mínimo)", "resourcePackFormat": 13, "dataPackFormat": 12,  "singularFolders": false, "usesComponents": false, "usesItemDefinitions": false, "estimated": false }
+  ]
+}

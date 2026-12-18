@@ -1,0 +1,5 @@
+{ "id": "rabbit_ears", "order": 2, "nameKey": "addon.rabbit_ears", "icon": "🐰", "attachTo": "head", "anchor": "top", "parts": [
+  { "id": "earL_out", "size": [1.4, 5, 1], "position": [-2, 2.5, 0], "color": "#f8f4e9", "colorable": true },
+  { "id": "earL_in", "size": [0.7, 3.5, 0.6], "position": [-2, 2.5, -0.4], "color": "#f7b6c2", "colorable": true },
+  { "id": "earR_out", "size": [1.4, 5, 1], "position": [2, 2.5, 0], "color": "#f8f4e9", "colorable": true },
+  { "id": "earR_in", "size": [0.7, 3.5, 0.6], "position": [2, 2.5, -0.4], "color": "#f7b6c2", "colorable": true } ] }

@@ -1,0 +1,19 @@
+{
+  "id": "slim", "order": 3, "nameKey": "model.slim", "icon": "🧍", "family": "humanoid", "addonScale": 0.5,
+  "parts": [
+    { "id": "head", "size": [4, 4, 4], "position": [8, 14, 8], "pivot": [8, 12, 8], "color": "#e8c07d", "overlayDelta": [32, 0],
+      "anchorPoints": { "top": [0, 2, 0], "back": [0, 0, 2], "left": [-2, 0, 0], "right": [2, 0, 0], "front": [0, 0, -2] },
+      "uv": { "north": [8, 8, 8, 8], "south": [24, 8, 8, 8], "east": [0, 8, 8, 8], "west": [16, 8, 8, 8], "up": [8, 0, 8, 8], "down": [16, 0, 8, 8] } },
+    { "id": "body", "size": [4, 6, 2], "position": [8, 9, 8], "pivot": [8, 6, 8], "color": "#6fa8dc", "overlayDelta": [16, 16],
+      "anchorPoints": { "back": [0, 0, 1], "front": [0, 0, -1], "down": [0, -3, 0], "top": [0, 3, 0] },
+      "uv": { "north": [20, 20, 8, 12], "south": [32, 20, 8, 12], "east": [28, 20, 4, 12], "west": [16, 20, 4, 12], "up": [20, 16, 8, 4], "down": [28, 16, 8, 4] } },
+    { "id": "armL", "size": [1.5, 6, 2], "position": [5.25, 9, 8], "pivot": [5.25, 12, 8], "color": "#8fd694", "overlayDelta": [16, 0],
+      "uv": { "north": [36, 52, 3, 12], "south": [44, 52, 3, 12], "east": [40, 52, 3, 12], "west": [32, 52, 3, 12], "up": [36, 48, 3, 4], "down": [40, 48, 3, 4] } },
+    { "id": "armR", "size": [1.5, 6, 2], "position": [10.75, 9, 8], "pivot": [10.75, 12, 8], "color": "#8fd694", "overlayDelta": [0, 16],
+      "uv": { "north": [44, 20, 3, 12], "south": [52, 20, 3, 12], "east": [48, 20, 3, 12], "west": [40, 20, 3, 12], "up": [44, 16, 3, 4], "down": [48, 16, 3, 4] } },
+    { "id": "legL", "size": [2, 6, 2], "position": [7, 3, 8], "pivot": [7, 6, 8], "color": "#f4a261", "overlayDelta": [-16, 0],
+      "uv": { "north": [20, 52, 4, 12], "south": [28, 52, 4, 12], "east": [24, 52, 4, 12], "west": [16, 52, 4, 12], "up": [20, 48, 4, 4], "down": [24, 48, 4, 4] } },
+    { "id": "legR", "size": [2, 6, 2], "position": [9, 3, 8], "pivot": [9, 6, 8], "color": "#f4a261", "overlayDelta": [0, 16],
+      "uv": { "north": [4, 20, 4, 12], "south": [12, 20, 4, 12], "east": [8, 20, 4, 12], "west": [0, 20, 4, 12], "up": [4, 16, 4, 4], "down": [8, 16, 4, 4] } }
+  ]
+}

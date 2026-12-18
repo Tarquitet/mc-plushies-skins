@@ -1,11 +1,31 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { useTranslations, defaultLocale } from '../i18n';
+const t = useTranslations(defaultLocale);
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<BaseLayout title={t('app.title')}>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">🧸 <b data-i18n="app.title">{t('app.title')}</b><span data-i18n="app.subtitle">{t('app.subtitle')}</span></div>
+      <div class="top-actions">
+        <div id="lang-switch" class="lang-switch"></div>
+        <button class="btn btn-glow" id="top-export" data-i18n="export.button">{t('export.button')}</button>
+      </div>
+    </header>
+
+    <nav class="rail" id="rail"></nav>
+
+    <main class="stage">
+      <div id="viewer"><div class="viewer-hint" data-i18n="preview.hint">{t('preview.hint')}</div></div>
+      <div class="carousel" id="carousel"></div>
+    </main>
+
+    <aside class="inspector" id="inspector"></aside>
+  </div>
+</BaseLayout>
+
+<script>
+  import { initApp } from '../lib/app';
+  initApp();
+</script>

@@ -1,0 +1,5 @@
+{ "id": "cat_ears", "order": 1, "nameKey": "addon.cat_ears", "icon": "🐱", "attachTo": "head", "anchor": "top", "parts": [
+  { "id": "earL_out", "size": [2, 2.5, 1], "position": [-2.5, 1.2, 0], "color": "#e8c07d", "colorable": true },
+  { "id": "earL_in", "size": [1, 1.5, 0.6], "position": [-2.5, 1.2, -0.4], "color": "#f7b6c2", "colorable": true },
+  { "id": "earR_out", "size": [2, 2.5, 1], "position": [2.5, 1.2, 0], "color": "#e8c07d", "colorable": true },
+  { "id": "earR_in", "size": [1, 1.5, 0.6], "position": [2.5, 1.2, -0.4], "color": "#f7b6c2", "colorable": true } ] }

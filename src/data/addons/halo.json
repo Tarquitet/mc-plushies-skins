@@ -1,0 +1,2 @@
+{ "id": "halo", "order": 9, "nameKey": "addon.halo", "icon": "😇", "attachTo": "head", "anchor": "top", "parts": [
+  { "id": "ring", "size": [6, 0.5, 6], "position": [0, 2.5, 0], "color": "#ffe066", "colorable": true } ] }

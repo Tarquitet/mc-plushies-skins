@@ -1,0 +1,21 @@
+{
+  "id": "sitting", "order": 2, "nameKey": "pose.sitting", "icon": "🪑",
+  "transforms": {},
+  "layout": {
+    "body": { "position": [8, 2, 8] }, "head": { "position": [8, 8, 8] },
+    "armL": { "position": [4, 2, 8] }, "armR": { "position": [12, 2, 8] },
+    "legL": { "position": [7, 1, 4.5], "uv": { "up": [21, 52, 2, 4], "down": [29, 52, 2, 4], "north": [25, 48, 2, 2], "south": [21, 48, 2, 2], "east": [25, 52, 2, 4], "west": [17, 52, 2, 4] } },
+    "legR": { "position": [9, 1, 4.5], "uv": { "up": [5, 20, 2, 4], "down": [13, 20, 2, 4], "north": [9, 16, 2, 2], "south": [5, 16, 2, 2], "east": [9, 20, 2, 4], "west": [1, 20, 2, 4] } }
+  },
+  "byFamily": {
+    "humanoid": {
+      "transforms": {},
+      "layout": {
+        "body": { "position": [8, 5, 8] }, "head": { "position": [8, 10, 8] },
+        "armL": { "position": [5, 5, 8] }, "armR": { "position": [11, 5, 8] },
+        "legL": { "position": [7, 1, 5], "size": [2, 2, 6], "uv": { "up": [20, 52, 4, 12], "down": [28, 52, 4, 12], "north": [24, 48, 4, 4], "south": [20, 48, 4, 4], "east": [24, 52, 4, 12], "west": [16, 52, 4, 12] } },
+        "legR": { "position": [9, 1, 5], "size": [2, 2, 6], "uv": { "up": [4, 20, 4, 12], "down": [12, 20, 4, 12], "north": [8, 16, 4, 4], "south": [4, 16, 4, 4], "east": [8, 20, 4, 12], "west": [0, 20, 4, 12] } }
+      }
+    }
+  }
+}

@@ -1,0 +1,3 @@
+{ "id": "cap", "order": 10, "nameKey": "addon.cap", "icon": "🧢", "attachTo": "head", "anchor": "top", "parts": [
+  { "id": "crown", "size": [8.4, 2, 8.4], "position": [0, 1, 0], "color": "#d94f4f", "colorable": true },
+  { "id": "brim", "size": [8.4, 0.6, 3], "position": [0, 0.2, -5.2], "color": "#b23a3a", "colorable": true } ] }

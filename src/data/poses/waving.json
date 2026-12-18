@@ -1,0 +1,11 @@
+{
+  "id": "waving", "order": 3, "nameKey": "pose.waving", "icon": "👋",
+  "transforms": { "armL": { "rotation": [0, 0, -22.5] }, "head": { "rotation": [0, 0, 22.5] } },
+  "layout": { "armL": { "position": [3, 8, 8] } },
+  "byFamily": {
+    "humanoid": {
+      "transforms": { "armL": { "rotation": [0, 0, -22.5] }, "head": { "rotation": [0, 0, 22.5] } },
+      "layout": { "armL": { "position": [3.5, 13, 8] } }
+    }
+  }
+}

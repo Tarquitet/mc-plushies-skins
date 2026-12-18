@@ -1,0 +1,4 @@
+{ "id": "dragon_tail", "order": 6, "nameKey": "addon.dragon_tail", "icon": "🐉", "attachTo": "body", "anchor": "back", "parts": [
+  { "id": "seg1", "size": [2, 2, 5], "position": [0, -0.5, 2.5], "color": "#7bc47f", "colorable": true },
+  { "id": "seg2", "size": [1.5, 1.5, 4], "position": [0, -1.2, 6.5], "color": "#7bc47f", "colorable": true },
+  { "id": "fin", "size": [0.6, 2.5, 3], "position": [0, 0.8, 7], "color": "#4e8f57", "colorable": true } ] }

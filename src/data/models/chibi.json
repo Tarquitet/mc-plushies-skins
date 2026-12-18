@@ -1,0 +1,19 @@
+{
+  "id": "chibi", "order": 1, "nameKey": "model.chibi", "icon": "🧸", "family": "chibi", "addonScale": 1,
+  "parts": [
+    { "id": "head", "size": [8, 8, 8], "position": [8, 10, 8], "pivot": [8, 6, 8], "color": "#e8c07d", "overlayDelta": [32, 0],
+      "anchorPoints": { "top": [0, 4, 0], "back": [0, 0, 4], "left": [-4, 0, 0], "right": [4, 0, 0], "front": [0, 0, -4] },
+      "uv": { "north": [8, 8, 8, 8], "south": [24, 8, 8, 8], "east": [0, 8, 8, 8], "west": [16, 8, 8, 8], "up": [8, 0, 8, 8], "down": [16, 0, 8, 8] } },
+    { "id": "body", "size": [6, 4, 4], "position": [8, 4, 8], "pivot": [8, 2, 8], "color": "#6fa8dc", "overlayDelta": [16, 16],
+      "anchorPoints": { "back": [0, 0, 2], "front": [0, 0, -2], "down": [0, -2, 0], "top": [0, 2, 0] },
+      "uv": { "north": [21, 20, 6, 4], "south": [33, 20, 6, 4], "east": [28, 20, 4, 4], "west": [16, 20, 4, 4], "up": [21, 16, 6, 4], "down": [29, 16, 6, 4] } },
+    { "id": "armL", "size": [2, 4, 2], "position": [4, 4, 8], "pivot": [4, 6, 8], "color": "#8fd694", "overlayDelta": [16, 0],
+      "uv": { "north": [37, 52, 2, 4], "south": [45, 52, 2, 4], "east": [41, 52, 2, 4], "west": [33, 52, 2, 4], "up": [37, 48, 2, 2], "down": [41, 48, 2, 2] } },
+    { "id": "armR", "size": [2, 4, 2], "position": [12, 4, 8], "pivot": [12, 6, 8], "color": "#8fd694", "overlayDelta": [0, 16],
+      "uv": { "north": [45, 20, 2, 4], "south": [53, 20, 2, 4], "east": [49, 20, 2, 4], "west": [41, 20, 2, 4], "up": [45, 16, 2, 2], "down": [49, 16, 2, 2] } },
+    { "id": "legL", "size": [2, 2, 3], "position": [7, 1, 7.5], "pivot": [7, 2, 7.5], "color": "#f4a261", "overlayDelta": [-16, 0],
+      "uv": { "north": [21, 52, 2, 2], "south": [29, 52, 2, 2], "east": [25, 52, 3, 2], "west": [17, 52, 3, 2], "up": [21, 48, 2, 3], "down": [25, 48, 2, 3] } },
+    { "id": "legR", "size": [2, 2, 3], "position": [9, 1, 7.5], "pivot": [9, 2, 7.5], "color": "#f4a261", "overlayDelta": [0, 16],
+      "uv": { "north": [5, 20, 2, 2], "south": [13, 20, 2, 2], "east": [9, 20, 3, 2], "west": [1, 20, 3, 2], "up": [5, 16, 2, 3], "down": [9, 16, 2, 3] } }
+  ]
+}

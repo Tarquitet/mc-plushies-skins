@@ -1,0 +1,5 @@
+{ "id": "wolf_ears", "order": 4, "nameKey": "addon.wolf_ears", "icon": "🐺", "attachTo": "head", "anchor": "top", "parts": [
+  { "id": "earL_out", "size": [1.8, 3, 1], "position": [-2.2, 1.5, 0], "color": "#9aa2b1", "colorable": true },
+  { "id": "earL_in", "size": [0.9, 1.8, 0.6], "position": [-2.2, 1.5, -0.4], "color": "#4a4f5a", "colorable": true },
+  { "id": "earR_out", "size": [1.8, 3, 1], "position": [2.2, 1.5, 0], "color": "#9aa2b1", "colorable": true },
+  { "id": "earR_in", "size": [0.9, 1.8, 0.6], "position": [2.2, 1.5, -0.4], "color": "#4a4f5a", "colorable": true } ] }
